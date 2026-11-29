@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>App Controller</title>
+  <link rel="stylesheet" href="../shared/control.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <section class="control" aria-label="App control">
+      <div class="control-heading">
+        <label for="value">App value</label>
+        <output id="readout" for="value">0%</output>
+      </div>
+      <div class="fader">
+        <input id="value" type="range" min="0" max="127" value="0" disabled>
+        <div class="scale" aria-hidden="true"><span>0</span><span>25</span><span>50</span><span>75</span><span>100</span></div>
+      </div>
+    </section>
+    <div class="connection">
+      <p id="status" role="status">Connect your Box App</p>
+      <button id="connect" type="button">Connect MIDI</button>
+    </div>
+  </main>
+  <script type="module" src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+main {
+  display: grid;
+  grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr);
+  align-items: start;
+  gap: clamp(32px, 7vw, 90px);
+  padding: clamp(24px, 7vw, 90px) clamp(20px, 5vw, 56px);
+}
+
+header { min-width: 0; }
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 13px;
+  color: var(--muted);
+  font: 10px/1 var(--mono);
+  letter-spacing: .16em;
+}
+.brand::before { content: ""; width: 16px; height: 2px; background: #d75d2e; }
+h1 { font-size: clamp(30px, 6vw, 66px); }
+.connection { margin-top: 20px; }
+
+@media (max-width: 700px) {
+  main { display: block; }
+  .control { margin-top: 24px; }
+}

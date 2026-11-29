@@ -1,0 +1,7 @@
+main {
+  max-width: 480px;
+  padding: 18px clamp(16px, 6vw, 28px) 24px;
+}
+
+.control { padding: 22px 20px; }
+.connection { margin-top: 16px; }

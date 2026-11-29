@@ -1,0 +1,12 @@
+{
+  "name": "ITG STROBO TUNER",
+  "id": "org.itg.strobo-tuner-dsp",
+  "version": "1.0.0",
+  "api": 1,
+  "description": "Precision +/-0.1 cent I/Q strobe tuner DSP engine with YIN note detection and 6 sweetened tuning presets.",
+  "sources": [
+    "src/dsp.cpp",
+    "src/ui.cpp",
+    "src/main.cpp"
+  ]
+}

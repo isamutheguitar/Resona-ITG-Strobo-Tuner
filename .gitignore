@@ -1,0 +1,6 @@
+﻿**/build/
+**/.resona-sdk-staging/
+**/.resona-sdk-backup/
+**/.resona-sdk-lock-*
+.DS_Store
+Thumbs.db

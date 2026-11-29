@@ -1,0 +1,11 @@
+{
+  "name": "ITG STROBO TUNER",
+  "id": "org.itg.strobo-tuner-box",
+  "version": "0.6.0",
+  "api": 1,
+  "description": "Dedicated digital strobe tuner Box App paired with org.itg.strobo-tuner-dsp.",
+  "kind": "app",
+  "sources": [
+    "src/app.cpp"
+  ]
+}
