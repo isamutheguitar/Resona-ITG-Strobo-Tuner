@@ -1,6 +1,9 @@
 # Resona-ITG-Strobo-Tuner
 
-![ITG STROBO TUNER Box App](box/images/screen.png)
+<p align="left">
+  <img src="box/images/cover.jpg" alt="ITG STROBO TUNER Cover" width="220" />
+  <img src="box/images/screen.png" alt="ITG STROBO TUNER Box App" width="409" />
+</p>
 
 High-precision `±0.1 cent` digital strobe tuner **DSP Sound Module** and **Resona Box App** (`v0.6.0`) for the **LIVTRA Resona Box**.
 
